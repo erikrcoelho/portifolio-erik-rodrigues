@@ -64,6 +64,7 @@ section#ficha{
    border-radius: 5px;
    margin-bottom: 10px;
    width: 100%;
+   text-align: center;
 }
 section#ficha h1{
     text-align: center;
@@ -77,7 +78,6 @@ img.foto{
     border-radius: 500px;
     border: solid 5px var(--borda);
     width: 200px;
-    margin: auto;
     margin-top: 10px;
 }
 div#fcontato{

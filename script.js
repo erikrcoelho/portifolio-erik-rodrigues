@@ -11,6 +11,16 @@ function clicar(event){
     }
 }
 
+const botaoTema = document.getElementById("mudartema")
+const corpo = document.body
+if (localStorage.getItem("tema") === "claro"){
+    corpo.classList.remove("escuro")
+}
 
+botaoTema.addEventListener("click", (e) => {
+    e.preventDefault()
+    corpo.classList.toggle("escuro")
 
-    
+    const temaAtual = corpo.classList.contains("escuro") ? "escuro" : "claro"
+    localStorage.setitem("tema", temaAtual)
+})

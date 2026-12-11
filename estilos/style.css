@@ -21,6 +21,30 @@ body{
     background-color: var(--fundo-principal);
     font-family: var(--fonte);
 }
+
+body.escuro{
+    background-color: black;
+    color: rgb(255, 255, 255);
+}
+
+#menu > ul > li:nth-child(1) > a > svg{
+    color:#cfe7f5;
+}
+#menu > ul > li:nth-child(2) > a > svg{
+    color:#cfe7f5;
+}
+#menu > ul > li:nth-child(3) > a > svg{
+    color:#cfe7f5;
+}
+#menu > ul > li:nth-child(4) > a > svg{
+    color:#cfe7f5;
+}
+#menu > ul > li:nth-child(5) > a > svg{
+    color:#cfe7f5;
+}
+#menu > ul > li:nth-child(6) > a > svg{
+    color:#cfe7f5;
+}
 header{
     background-color: var(--borda);
     display: flex;
@@ -31,6 +55,9 @@ header{
      top: 0;
     z-index: 1;
     
+}
+body.escuro article {
+  background: #204472;
 }
 nav#menu{
    width: 100%;

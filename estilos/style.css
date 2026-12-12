@@ -23,28 +23,11 @@ body{
 }
 
 body.escuro{
-    background-color: black;
-    color: rgb(255, 255, 255);
+    background-color: #232E3C;
+    color: #F6F1E0;
 }
 
-#menu > ul > li:nth-child(1) > a > svg{
-    color:#cfe7f5;
-}
-#menu > ul > li:nth-child(2) > a > svg{
-    color:#cfe7f5;
-}
-#menu > ul > li:nth-child(3) > a > svg{
-    color:#cfe7f5;
-}
-#menu > ul > li:nth-child(4) > a > svg{
-    color:#cfe7f5;
-}
-#menu > ul > li:nth-child(5) > a > svg{
-    color:#cfe7f5;
-}
-#menu > ul > li:nth-child(6) > a > svg{
-    color:#cfe7f5;
-}
+
 header{
     background-color: var(--borda);
     display: flex;
@@ -57,7 +40,19 @@ header{
     
 }
 body.escuro article {
-  background: #204472;
+  background: #6F7984;
+}
+body.escuro section#ficha{
+    background: #6F7984;
+}
+body.escuro #formacao-conteiner{
+    background: #232E3C;
+}
+body.escuro #projeto-container{
+    background: #232E3C;
+}
+body.escuro footer{
+    background: #334255;
 }
 nav#menu{
    width: 100%;
@@ -80,6 +75,24 @@ nav#menu ul li:nth-child(6){
 }
 nav#menu a.link{
     border-radius: 20px;
+}
+#menu > ul > li:nth-child(1) > a > svg{
+    color:#cfe7f5;
+}
+#menu > ul > li:nth-child(2) > a > svg{
+    color:#cfe7f5;
+}
+#menu > ul > li:nth-child(3) > a > svg{
+    color:#cfe7f5;
+}
+#menu > ul > li:nth-child(4) > a > svg{
+    color:#cfe7f5;
+}
+#menu > ul > li:nth-child(5) > a > svg{
+    color:#cfe7f5;
+}
+#menu > ul > li:nth-child(6) > a > svg{
+    color:#cfe7f5;
 }
 main{
     display: grid;
